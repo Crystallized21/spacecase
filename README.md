@@ -73,11 +73,6 @@ monitoring.
 > I won’t be providing a local development environment because the project is tied to my school’s setup, has privacy and
 > security concerns, and won’t run properly outside of it.
 
-- Linting: `npm run lint` (Biome)
-- Build: `npm run build`
-- Start (prod): `npm start`
-- Dev server uses Next.js Turbopack by default. Use `npm run devNoTurbopack` if you hit issues.
-
 ## tl;dr
 
 At my school, teaching spaces called Kāingas got split into smaller Commons with multiple rooms because the school grew.
